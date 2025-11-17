@@ -33,13 +33,13 @@
   </li>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations_v2"><b>modules/az_region_abbreviations_v2</b></a></summary>
+      <summary><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations"><b>modules/az_region_abbreviations</b></a></summary>
       <ul>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations_v2#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations_v2#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations_v2#changelog">Changelog</a>
+        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations#changelog">Changelog</a>
           <ul>
-               <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations_v2#v100-2025-11-17">v1.0.0 (2025-11-17)</a></li>
+               <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations#v100-2025-11-17">v1.0.0 (2025-11-17)</a></li>
           </ul>
         </li>
       </ul>
@@ -47,13 +47,13 @@
   </li>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2"><b>modules/az_storage_account_v2</b></a></summary>
+      <summary><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account"><b>modules/az_storage_account</b></a></summary>
       <ul>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#changelog">Changelog</a>
+        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account#changelog">Changelog</a>
           <ul>
-               <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#v100-2025-11-17">v1.0.0 (2025-11-17)</a></li>
+               <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account#v100-2025-11-17">v1.0.0 (2025-11-17)</a></li>
           </ul>
         </li>
       </ul>

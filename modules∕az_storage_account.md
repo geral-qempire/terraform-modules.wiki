@@ -3,8 +3,8 @@
 To use this module in your Terraform, refer to the below module example:
 
 ```hcl
-module "modules_az_storage_account_v2" {
-  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_storage_account_v2/v1.0.0"
+module "modules_az_storage_account" {
+  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_storage_account/v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -142,4 +142,4 @@ No modules.
 
 ## `v1.0.0` (2025-11-17)
 
-- :twisted_rightwards_arrows:**[PR #3](https://github.com/geral-qempire/terraform-modules/pull/3)** - Add first modules
+- :twisted_rightwards_arrows:**[PR #4](https://github.com/geral-qempire/terraform-modules/pull/4)** - Update module names
