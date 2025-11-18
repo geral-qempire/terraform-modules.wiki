@@ -7,11 +7,11 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [modules/az_action_group_map](/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map) | v1.0.0 |
-| [modules/az_rbac_profile_assignment](/geral-qempire/terraform-modules/wiki/modules∕az_rbac_profile_assignment) | v1.0.0 |
-| [modules/az_region_abbreviations_v2](/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations_v2) | v1.0.0 |
+| [modules/az_action_group_map](/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map) | v1.0.1 |
+| [modules/az_rbac_profile_assignment](/geral-qempire/terraform-modules/wiki/modules∕az_rbac_profile_assignment) | v1.0.1 |
+| [modules/az_region_abbreviations_v2](/geral-qempire/terraform-modules/wiki/modules∕az_region_abbreviations_v2) | v1.0.1 |
 | [modules/az_role_assignment](/geral-qempire/terraform-modules/wiki/modules∕az_role_assignment) | v1.0.0 |
-| [modules/az_storage_account_v2](/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2) | v1.0.0 |
+| [modules/az_storage_account_v2](/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2) | v1.0.1 |
 
 ## How to Use
 

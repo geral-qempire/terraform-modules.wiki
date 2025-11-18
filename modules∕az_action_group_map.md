@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_az_action_group_map" {
-  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_action_group_map/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_action_group_map/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -59,6 +59,10 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-11-18)
+
+- :twisted_rightwards_arrows:**[PR #9](https://github.com/geral-qempire/terraform-modules/pull/9)** - fix(az_rbac_profile_assignment): Fix module reference
 
 ## `v1.0.0` (2025-11-18)
 

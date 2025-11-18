@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_az_rbac_profile_assignment" {
-  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_rbac_profile_assignment/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_rbac_profile_assignment/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -28,7 +28,7 @@ No requirements.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_rbac_assignments"></a> [rbac\_assignments](#module\_rbac\_assignments) | ../az_role_assignment | n/a |
+| <a name="module_rbac_assignments"></a> [rbac\_assignments](#module\_rbac\_assignments) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_role_assignment/v1.0.0 |
 
 ## Resources
 
@@ -58,6 +58,10 @@ No requirements.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-11-18)
+
+- :twisted_rightwards_arrows:**[PR #9](https://github.com/geral-qempire/terraform-modules/pull/9)** - fix(az_rbac_profile_assignment): Fix module reference
 
 ## `v1.0.0` (2025-11-18)
 
