@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_az_storage_account_v2" {
-  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_storage_account_v2/v1.0.1"
+  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_storage_account_v2/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -17,12 +17,14 @@ module "modules_az_storage_account_v2" {
 
 | Name | Version |
 |------|---------|
+| <a name="requirement_azapi"></a> [azapi](#requirement\_azapi) | >= 1.13.1 |
 | <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | >= 4.38.1 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
+| <a name="provider_azapi"></a> [azapi](#provider\_azapi) | >= 1.13.1 |
 | <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | >= 4.38.1 |
 | <a name="provider_azurerm.dns"></a> [azurerm.dns](#provider\_azurerm.dns) | >= 4.38.1 |
 
@@ -34,6 +36,7 @@ No modules.
 
 | Name | Type |
 |------|------|
+| [azapi_update_resource.geo_priority_replication](https://registry.terraform.io/providers/azure/azapi/latest/docs/resources/update_resource) | resource |
 | [azurerm_monitor_metric_alert.availability](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/monitor_metric_alert) | resource |
 | [azurerm_monitor_metric_alert.success_server_latency](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/monitor_metric_alert) | resource |
 | [azurerm_monitor_metric_alert.used_capacity](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/monitor_metric_alert) | resource |
@@ -79,6 +82,7 @@ No modules.
 | <a name="input_container_delete_retention_days"></a> [container\_delete\_retention\_days](#input\_container\_delete\_retention\_days) | Retention (in days) for container soft delete. Omit to leave unset. | `number` | `null` | no |
 | <a name="input_dns_resource_group_name"></a> [dns\_resource\_group\_name](#input\_dns\_resource\_group\_name) | Resource Group name containing the Private DNS Zones for storage endpoints. | `string` | `""` | no |
 | <a name="input_enable_availability_alert"></a> [enable\_availability\_alert](#input\_enable\_availability\_alert) | Enable the availability metric alert. | `bool` | `true` | no |
+| <a name="input_enable_geo_priority_replication"></a> [enable\_geo\_priority\_replication](#input\_enable\_geo\_priority\_replication) | Enables Geo Priority Replication for blob storage via AzAPI. | `bool` | `false` | no |
 | <a name="input_enable_private_endpoint_blob"></a> [enable\_private\_endpoint\_blob](#input\_enable\_private\_endpoint\_blob) | Create a private endpoint for blob service. | `bool` | `true` | no |
 | <a name="input_enable_private_endpoint_dfs"></a> [enable\_private\_endpoint\_dfs](#input\_enable\_private\_endpoint\_dfs) | Create a private endpoint for dfs (Data Lake Gen2) service. | `bool` | `false` | no |
 | <a name="input_enable_private_endpoint_file"></a> [enable\_private\_endpoint\_file](#input\_enable\_private\_endpoint\_file) | Create a private endpoint for file service. | `bool` | `false` | no |
@@ -139,6 +143,10 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2025-11-19)
+
+- :twisted_rightwards_arrows:**[PR #10](https://github.com/geral-qempire/terraform-modules/pull/10)** - feature(az_storage_account_v2): Add geo replication flag
 
 ## `v1.0.1` (2025-11-18)
 
