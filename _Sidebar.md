@@ -70,6 +70,7 @@
         <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#attributes">Attributes</a></li>
         <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#changelog">Changelog</a>
           <ul>
+               <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#v111-2025-11-19">v1.1.1 (2025-11-19)</a></li>
                <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#v110-2025-11-19">v1.1.0 (2025-11-19)</a></li>
                <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#v101-2025-11-18">v1.0.1 (2025-11-18)</a></li>
                <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_storage_account_v2#v100-2025-11-18">v1.0.0 (2025-11-18)</a></li>
