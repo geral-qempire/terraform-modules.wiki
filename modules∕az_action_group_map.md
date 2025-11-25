@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_az_action_group_map" {
-  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_action_group_map/v1.0.1"
+  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_action_group_map/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -41,11 +41,8 @@ No modules.
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
 | <a name="input_email_receivers"></a> [email\_receivers](#input\_email\_receivers) | Map of email receivers to add to the action group, keyed by receiver name. | <pre>map(object({<br/>    email_address = string<br/>  }))</pre> | n/a | yes |
-| <a name="input_environment"></a> [environment](#input\_environment) | Environment project (dev, qua or prd) | `string` | n/a | yes |
-| <a name="input_location"></a> [location](#input\_location) | Azure region for the deployment. | `string` | n/a | yes |
-| <a name="input_region_abbreviations"></a> [region\_abbreviations](#input\_region\_abbreviations) | Map of Azure locations to abbreviations. Recommended to pass from the shared modules/region-abbreviations module. | `map(string)` | n/a | yes |
+| <a name="input_name"></a> [name](#input\_name) | Name of the action group. | `string` | n/a | yes |
 | <a name="input_resource_group_name"></a> [resource\_group\_name](#input\_resource\_group\_name) | Resource group in which to create the action group. | `string` | n/a | yes |
-| <a name="input_service_prefix"></a> [service\_prefix](#input\_service\_prefix) | Prefix or name of the project | `string` | n/a | yes |
 | <a name="input_enabled"></a> [enabled](#input\_enabled) | Whether the action group is enabled. | `bool` | `true` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | Tags applied to the action group. | `map(string)` | `{}` | no |
 
@@ -59,6 +56,10 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2025-11-25)
+
+- :twisted_rightwards_arrows:**[PR #12](https://github.com/geral-qempire/terraform-modules/pull/12)** - feature: add new base modules
 
 ## `v1.0.1` (2025-11-18)
 

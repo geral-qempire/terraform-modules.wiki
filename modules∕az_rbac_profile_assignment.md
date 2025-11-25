@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_az_rbac_profile_assignment" {
-  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_rbac_profile_assignment/v1.0.1"
+  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_rbac_profile_assignment/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -26,14 +26,13 @@ No requirements.
 
 ## Modules
 
-| Name | Source | Version |
-|------|--------|---------|
-| <a name="module_rbac_assignments"></a> [rbac\_assignments](#module\_rbac\_assignments) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_role_assignment/v1.0.0 |
+No modules.
 
 ## Resources
 
 | Name | Type |
 |------|------|
+| [azurerm_role_assignment.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
 | [azuread_group.groups](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/data-sources/group) | data source |
 | [azuread_service_principal.service_principals](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/data-sources/service_principal) | data source |
 | [azuread_user.users](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/data-sources/user) | data source |
@@ -58,6 +57,10 @@ No requirements.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2025-11-25)
+
+- :twisted_rightwards_arrows:**[PR #12](https://github.com/geral-qempire/terraform-modules/pull/12)** - feature: add new base modules
 
 ## `v1.0.1` (2025-11-18)
 
