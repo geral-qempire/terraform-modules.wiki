@@ -39,6 +39,7 @@
         <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_private_endpoint#attributes">Attributes</a></li>
         <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_private_endpoint#changelog">Changelog</a>
           <ul>
+               <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_private_endpoint#v101-2025-12-03">v1.0.1 (2025-12-03)</a></li>
                <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_private_endpoint#v100-2025-11-27">v1.0.0 (2025-11-27)</a></li>
           </ul>
         </li>

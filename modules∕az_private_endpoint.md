@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "modules_az_private_endpoint" {
-  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_private_endpoint/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-modules.git?ref=modules/az_private_endpoint/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -51,7 +51,7 @@ No modules.
 | <a name="input_dns_resource_group_name"></a> [dns\_resource\_group\_name](#input\_dns\_resource\_group\_name) | Resource Group name containing the Private DNS Zones. | `string` | `""` | no |
 | <a name="input_is_manual_connection"></a> [is\_manual\_connection](#input\_is\_manual\_connection) | Whether the connection is manual (requires approval) or automatic. | `bool` | `false` | no |
 | <a name="input_private_dns_zones"></a> [private\_dns\_zones](#input\_private\_dns\_zones) | List of private DNS zone names to associate with the private endpoint. | `list(string)` | `[]` | no |
-| <a name="input_private_endpoint_location"></a> [private\_endpoint\_location](#input\_private\_endpoint\_location) | Location to deploy Private Endpoint. If empty, falls back to module location. | `string` | `""` | no |
+| <a name="input_private_endpoint_location"></a> [private\_endpoint\_location](#input\_private\_endpoint\_location) | Location to deploy Private Endpoint. If null, falls back to module location. | `string` | `null` | no |
 | <a name="input_subnet_id"></a> [subnet\_id](#input\_subnet\_id) | Subnet ID where private endpoint will be deployed. | `string` | `null` | no |
 | <a name="input_subnet_name"></a> [subnet\_name](#input\_subnet\_name) | Subnet name used when subnet\_id is not provided. | `string` | `null` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | Optional tags to add to resources. | `map(string)` | `{}` | no |
@@ -70,6 +70,10 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-12-03)
+
+- :twisted_rightwards_arrows:**[PR #15](https://github.com/geral-qempire/terraform-modules/pull/15)** - Update private endpoint module
 
 ## `v1.0.0` (2025-11-27)
 

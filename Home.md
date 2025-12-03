@@ -9,7 +9,7 @@ providing an overview of their functionality and the latest versions.
 | -- | -- |
 | [modules/az_action_group_map](/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map) | v1.0.0 |
 | [modules/az_name_generator](/geral-qempire/terraform-modules/wiki/modules∕az_name_generator) | v1.0.0 |
-| [modules/az_private_endpoint](/geral-qempire/terraform-modules/wiki/modules∕az_private_endpoint) | v1.0.0 |
+| [modules/az_private_endpoint](/geral-qempire/terraform-modules/wiki/modules∕az_private_endpoint) | v1.0.1 |
 | [modules/az_rbac_profile_assignment](/geral-qempire/terraform-modules/wiki/modules∕az_rbac_profile_assignment) | v1.0.0 |
 | [modules/az_storage_account](/geral-qempire/terraform-modules/wiki/modules∕az_storage_account) | v1.0.0 |
 
