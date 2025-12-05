@@ -19,20 +19,6 @@
   </li>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map∕tests"><b>modules/az_action_group_map/tests</b></a></summary>
-      <ul>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map∕tests#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map∕tests#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map∕tests#changelog">Changelog</a>
-          <ul>
-               <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_action_group_map∕tests#v100-2025-12-05">v1.0.0 (2025-12-05)</a></li>
-          </ul>
-        </li>
-      </ul>
-    </details>
-  </li>
-  <li>
-    <details>
       <summary><a href="/geral-qempire/terraform-modules/wiki/modules∕az_name_generator"><b>modules/az_name_generator</b></a></summary>
       <ul>
         <li><a href="/geral-qempire/terraform-modules/wiki/modules∕az_name_generator#usage">Usage</a></li>
